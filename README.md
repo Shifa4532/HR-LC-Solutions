@@ -1,1 +1,1 @@
-# Collection of LeetCode / GFG / Hackerrank questions.
+# Collection of LeetCode and Hackerrank questions.
